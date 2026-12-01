@@ -1,0 +1,6 @@
+﻿datos/MNIST/
+__pycache__/
+*.pyc
+
+modelos/*.pth
+modelos/*.joblib
